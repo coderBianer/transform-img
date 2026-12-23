@@ -8,8 +8,8 @@
     "dev": "electron-vite dev",
     "build": "electron-vite build",
     "typecheck": "tsc --noEmit -p tsconfig.node.json && vue-tsc --noEmit -p tsconfig.web.json",
-    "build:win": "npm run build && electron-builder --win",
-    "build:win:dir": "npm run build && electron-builder --win --dir"
+    "build:win": "npm run build && electron-builder --win --publish never",
+    "build:win:dir": "npm run build && electron-builder --win --dir --publish never"
   },
   "dependencies": {
     "chokidar": "^4.0.3"
